@@ -1,0 +1,18 @@
+:root { --bg:#0f1226; --panel:#1b1f3b; --text:#e9ecff; --accent:#7aa2ff; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial; color:var(--text); background:radial-gradient(1000px 600px at 20% 0%, #1a1e39, #0d1024); }
+.app { max-width: 880px; margin: 24px auto; padding: 16px; display: grid; grid-template-columns: 1fr 260px; gap: 20px; align-items: start; }
+h1 { margin: 8px 0 12px; font-weight: 800; letter-spacing: 0.5px; }
+#board, #next { background:#0a0d1f; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.25), inset 0 0 0 1px rgba(255,255,255,.06); }
+.side { background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.06); border-radius: 16px; padding: 14px; position: sticky; top: 16px; }
+.stat { display:flex; justify-content:space-between; margin: 6px 0; padding: 8px 10px; background: rgba(0,0,0,.2); border-radius:10px; }
+.stat span { opacity:.7; }
+.next { margin-top: 10px; display: grid; gap: 8px; }
+.buttons { display: grid; grid-template-columns: repeat(3,1fr); gap:8px; margin-top: 12px; }
+button { padding:10px 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,.1); background: linear-gradient(#263060, #1a2146); color: var(--text); cursor: pointer; font-weight: 600; }
+button:hover { filter: brightness(1.06); }
+.hint { font-size: 12px; opacity: .8; margin-top: 10px; }
+@media (max-width: 800px) {
+  .app { grid-template-columns: 1fr; }
+  #board { margin: 0 auto; }
+}
